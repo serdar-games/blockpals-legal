@@ -1,6 +1,6 @@
-# BlockPals – legal pages
+# Gridpals – legal pages
 
-Privacy policy, terms of use and support page for the BlockPals iOS app, served with GitHub Pages:
+Privacy policy, terms of use and support page for the Gridpals iOS app, served with GitHub Pages:
 
 - https://serdar-games.github.io/blockpals-legal/privacy.html
 - https://serdar-games.github.io/blockpals-legal/terms.html
